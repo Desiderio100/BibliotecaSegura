@@ -11,7 +11,7 @@ import SwiftUI
 struct BibliotecaSeguraApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()
         }
     }
 }
